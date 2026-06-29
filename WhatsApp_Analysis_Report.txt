@@ -1,0 +1,19 @@
+
+WHATSAPP CHAT ANALYZER REPORT
+==========================================
+
+Total Messages      : 3178
+Participants        : 6
+Active Days         : 60
+Active Months       : 2
+
+Peak Hour           : 18:00
+Most Active Weekday : Wednesday
+Most Active Month   : May 2024
+
+Useful Words        : 19234
+Unique Words        : 520
+
+Total Emojis        : 0
+
+Project Completed Successfully
